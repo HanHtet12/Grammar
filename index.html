@@ -1,168 +1,231 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grammar Exercise</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 20px;
-            background-color: #f4f4f9;
-            color: #333;
-        }
-        .container {
-            max-width: 800px;
-            margin: auto;
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        .question-list {
-            list-style-type: decimal;
-            padding-left: 20px;
-            margin: 0;
-        }
-        .question-item {
-            margin-bottom: 18px;
-            line-height: 1.5;
-        }
-        .instruction {
-            display: block;
-            font-style: italic;
-            color: #555;
-            margin-top: 4px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Grammar Exercise</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 16px;
+    touch-action: pan-y;
+  }
+
+  body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: system-ui, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #222;
+    background: #fff;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  ol {
+    margin: 0;
+    padding-left: 24px;
+  }
+
+  li {
+    margin-bottom: 16px;
+  }
+
+  .instruction {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.875rem;
+    font-style: italic;
+    color: #666;
+  }
+</style>
 </head>
+
 <body>
 
 <div class="container">
-    <ol class="question-list">
-        <li class="question-item">
-            The chef prepared a delicious meal for the guests.
-            <span class="instruction">(Rewrite the sentence in Passive Voice.)</span>
-        </li>
-        <li class="question-item">
-            She packed her suitcase. She called a taxi to the airport.
-            <span class="instruction">(Join the sentences using 'After + V-ing'.)</span>
-        </li>
-        <li class="question-item">
-            As soon as the rain stopped, the children ran out to play.
-            <span class="instruction">(Rewrite the sentence, beginning with 'No sooner'.)</span>
-        </li>
-        <li class="question-item">
-            When the ambulance arrived, the injured man had already been taken to the clinic.
-            <span class="instruction">(Rewrite the sentence, beginning with 'By the time'.)</span>
-        </li>
-        <li class="question-item">
-            You can submit the form online. You can hand it in at the office.
-            <span class="instruction">(Join the sentences, using 'Either-or'.)</span>
-        </li>
-        <li class="question-item">
-            She does not drink coffee. She does not drink tea.
-            <span class="instruction">(Join the sentences, using 'Neither-nor'.)</span>
-        </li>
-        <li class="question-item">
-            Mount Everest is higher than any other mountain in the world.
-            <span class="instruction">(Rewrite the sentence using positive degree. [D1])</span>
-        </li>
-        <li class="question-item">
-            He won the gold medal. He broke the national record.
-            <span class="instruction">(Join the sentences, beginning with 'Not only ... but also'.)</span>
-        </li>
-        <li class="question-item">
-            The manager attended the conference. His assistant attended the conference too.
-            <span class="instruction">(Join the sentences using 'Both-and'.)</span>
-        </li>
-        <li class="question-item">
-            Mother said to me, "Don't forget to lock the back door before you sleep."
-            <span class="instruction">(Change the sentence into reported speech.)</span>
-        </li>
-        <li class="question-item">
-            The heavy storm damaged several houses in the village.
-            <span class="instruction">(Rewrite the sentence in Passive Voice.)</span>
-        </li>
-        <li class="question-item">
-            He read the instructions carefully. He assembled the bookshelf.
-            <span class="instruction">(Join the sentences using 'After + V-ing'.)</span>
-        </li>
-        <li class="question-item">
-            As soon as the lights went out, everyone started looking for candles.
-            <span class="instruction">(Rewrite the sentence, beginning with 'No sooner'.)</span>
-        </li>
-        <li class="question-item">
-            When the teacher returned to the room, the students had finished the exercise.
-            <span class="instruction">(Rewrite the sentence, beginning with 'By the time'.)</span>
-        </li>
-        <li class="question-item">
-            We can take the morning train. We can take the afternoon bus.
-            <span class="instruction">(Join the sentences, using 'Either-or'.)</span>
-        </li>
-        <li class="question-item">
-            The movie was not entertaining. The movie was not informative.
-            <span class="instruction">(Join the sentences, using 'Neither-nor'.)</span>
-        </li>
-        <li class="question-item">
-            No other metal is as precious as platinum.
-            <span class="instruction">(Rewrite the sentence using superlative degree. [D3])</span>
-        </li>
-        <li class="question-item">
-            She is fluent in French. She can speak Spanish well.
-            <span class="instruction">(Join the sentences, beginning with 'Not only ... but also'.)</span>
-        </li>
-        <li class="question-item">
-            Both of the brothers didn't pass the driving test.
-            <span class="instruction">(Rewrite the sentence using 'neither of'.)</span>
-        </li>
-        <li class="question-item">
-            The teacher asked the students why they had not submitted their assignments on time.
-            <span class="instruction">(Change the sentence into direct speech.)</span>
-        </li>
-        <li class="question-item">
-            The committee will announce the results tomorrow morning.
-            <span class="instruction">(Rewrite the sentence in Passive Voice.)</span>
-        </li>
-        <li class="question-item">
-            She saved enough money. She bought a new laptop.
-            <span class="instruction">(Join the sentences using 'After + V-ing'.)</span>
-        </li>
-        <li class="question-item">
-            As soon as the plane landed, the passengers unfastened their seatbelts.
-            <span class="instruction">(Rewrite the sentence, beginning with 'No sooner'.)</span>
-        </li>
-        <li class="question-item">
-            When the firefighters got there, the fire had destroyed the entire warehouse.
-            <span class="instruction">(Rewrite the sentence, beginning with 'By the time'.)</span>
-        </li>
-        <li class="question-item">
-            Sarah or her sisters are responsible for decorating the hall.
-            <span class="instruction">(Rewrite the sentence using 'Either-or'.)</span>
-        </li>
-        <li class="question-item">
-            He did not apologize for his mistake. He did not offer any explanation.
-            <span class="instruction">(Join the sentences, using 'Neither-nor'.)</span>
-        </li>
-        <li class="question-item">
-            Tokyo is the most populous city in Japan.
-            <span class="instruction">(Rewrite the sentence using comparative degree. [D2])</span>
-        </li>
-        <li class="question-item">
-            The new software saves time. It also reduces human error.
-            <span class="instruction">(Join the sentences, beginning with 'Not only ... but also'.)</span>
-        </li>
-        <li class="question-item">
-            "Where did you put my car keys yesterday?" David asked his wife.
-            <span class="instruction">(Change the sentence into reported speech.)</span>
-        </li>
-        <li class="question-item">
-            She told her friend that she would visit Bagan the following month.
-            <span class="instruction">(Change the sentence into direct speech.)</span>
-        </li>
-    </ol>
+  <ol>
+    <li>
+      The chef prepared a delicious meal for the guests.
+      <span class="instruction">(Rewrite the sentence in Passive Voice.)</span>
+    </li>
+    <li>
+      She packed her suitcase. She called a taxi to the airport.
+      <span class="instruction">(Join the sentences using 'After + V-ing'.)</span>
+    </li>
+    <li>
+      As soon as the rain stopped, the children ran out to play.
+      <span class="instruction">(Rewrite the sentence, beginning with 'No sooner'.)</span>
+    </li>
+    <li>
+      When the ambulance arrived, the injured man had already been taken to the clinic.
+      <span class="instruction">(Rewrite the sentence, beginning with 'By the time'.)</span>
+    </li>
+    <li>
+      You can submit the form online. You can hand it in at the office.
+      <span class="instruction">(Join the sentences, using 'Either-or'.)</span>
+    </li>
+    <li>
+      She does not drink coffee. She does not drink tea.
+      <span class="instruction">(Join the sentences, using 'Neither-nor'.)</span>
+    </li>
+    <li>
+      Mount Everest is higher than any other mountain in the world.
+      <span class="instruction">(Rewrite the sentence using positive degree. [D1])</span>
+    </li>
+    <li>
+      He won the gold medal. He broke the national record.
+      <span class="instruction">(Join the sentences, beginning with 'Not only ... but also'.)</span>
+    </li>
+    <li>
+      The manager attended the conference. His assistant attended the conference too.
+      <span class="instruction">(Join the sentences using 'Both-and'.)</span>
+    </li>
+    <li>
+      Mother said to me, "Don't forget to lock the back door before you sleep."
+      <span class="instruction">(Change the sentence into reported speech.)</span>
+    </li>
+    <li>
+      The heavy storm damaged several houses in the village.
+      <span class="instruction">(Rewrite the sentence in Passive Voice.)</span>
+    </li>
+    <li>
+      He read the instructions carefully. He assembled the bookshelf.
+      <span class="instruction">(Join the sentences using 'After + V-ing'.)</span>
+    </li>
+    <li>
+      As soon as the lights went out, everyone started looking for candles.
+      <span class="instruction">(Rewrite the sentence, beginning with 'No sooner'.)</span>
+    </li>
+    <li>
+      When the teacher returned to the room, the students had finished the exercise.
+      <span class="instruction">(Rewrite the sentence, beginning with 'By the time'.)</span>
+    </li>
+    <li>
+      We can take the morning train. We can take the afternoon bus.
+      <span class="instruction">(Join the sentences, using 'Either-or'.)</span>
+    </li>
+    <li>
+      The movie was not entertaining. The movie was not informative.
+      <span class="instruction">(Join the sentences, using 'Neither-nor'.)</span>
+    </li>
+    <li>
+      No other metal is as precious as platinum.
+      <span class="instruction">(Rewrite the sentence using superlative degree. [D3])</span>
+    </li>
+    <li>
+      She is fluent in French. She can speak Spanish well.
+      <span class="instruction">(Join the sentences, beginning with 'Not only ... but also'.)</span>
+    </li>
+    <li>
+      Both of the brothers didn't pass the driving test.
+      <span class="instruction">(Rewrite the sentence using 'neither of'.)</span>
+    </li>
+    <li>
+      The teacher asked the students why they had not submitted their assignments on time.
+      <span class="instruction">(Change the sentence into direct speech.)</span>
+    </li>
+    <li>
+      The committee will announce the results tomorrow morning.
+      <span class="instruction">(Rewrite the sentence in Passive Voice.)</span>
+    </li>
+    <li>
+      She saved enough money. She bought a new laptop.
+      <span class="instruction">(Join the sentences using 'After + V-ing'.)</span>
+    </li>
+    <li>
+      As soon as the plane landed, the passengers unfastened their seatbelts.
+      <span class="instruction">(Rewrite the sentence, beginning with 'No sooner'.)</span>
+    </li>
+    <li>
+      When the firefighters got there, the fire had destroyed the entire warehouse.
+      <span class="instruction">(Rewrite the sentence, beginning with 'By the time'.)</span>
+    </li>
+    <li>
+      Sarah is responsible for decorating the hall. Her sisters are responsible for decorating the hall.
+      <span class="instruction">(Rewrite the sentence using 'Either-or'.)</span>
+    </li>
+    <li>
+      He did not apologize for his mistake. He did not offer any explanation.
+      <span class="instruction">(Join the sentences, using 'Neither-nor'.)</span>
+    </li>
+    <li>
+      Tokyo is the most populous city in Japan.
+      <span class="instruction">(Rewrite the sentence using comparative degree. [D2])</span>
+    </li>
+    <li>
+      The new software saves time. It also reduces human error.
+      <span class="instruction">(Join the sentences, beginning with 'Not only ... but also'.)</span>
+    </li>
+    <li>
+      "Where did you put my car keys yesterday?" David asked his wife.
+      <span class="instruction">(Change the sentence into reported speech.)</span>
+    </li>
+    <li>
+      She told her friend that she would visit Bagan the following month.
+      <span class="instruction">(Change the sentence into direct speech.)</span>
+    </li>
+  </ol>
 </div>
+
+<script>
+(() => {
+  const root = document.documentElement;
+
+  let fontSize = 16;
+  let startDistance = 0;
+  let startFontSize = 16;
+
+  const MIN_FONT_SIZE = 12;
+  const MAX_FONT_SIZE = 30;
+
+  function getDistance(touches) {
+    const dx = touches[0].clientX - touches[1].clientX;
+    const dy = touches[0].clientY - touches[1].clientY;
+
+    return Math.sqrt(dx * dx + dy * dy);
+  }
+
+  document.addEventListener('touchstart', (event) => {
+    if (event.touches.length === 2) {
+      startDistance = getDistance(event.touches);
+      startFontSize = fontSize;
+    }
+  }, { passive: true });
+
+  document.addEventListener('touchmove', (event) => {
+    if (event.touches.length === 2 && startDistance > 0) {
+      event.preventDefault();
+
+      const currentDistance = getDistance(event.touches);
+      const scale = currentDistance / startDistance;
+
+      fontSize = Math.min(
+        MAX_FONT_SIZE,
+        Math.max(MIN_FONT_SIZE, startFontSize * scale)
+      );
+
+      root.style.fontSize = fontSize + 'px';
+    }
+  }, { passive: false });
+
+  function resetGesture() {
+    startDistance = 0;
+  }
+
+  document.addEventListener('touchend', resetGesture);
+  document.addEventListener('touchcancel', resetGesture);
+})();
+</script>
 
 </body>
 </html>
